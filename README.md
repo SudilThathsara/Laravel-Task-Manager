@@ -21,7 +21,7 @@ Follow these step-by-step instructions to get the project running on your local 
 
 **1. Clone the repository**
 ```bash
-git clone <your-repository-url>
+git clone <repository-url>
 cd "Laravel Task Manager"
 ```
 
@@ -36,11 +36,10 @@ npm install
 ```
 
 **4. Set up Environment Variables**
-Copy the `.env.example` file to create your `.env` file:
+create your `.env` file:
 ```bash
-cp .env.example .env
+cp .env
 ```
-*(On Windows Command Prompt, use `copy .env.example .env`)*
 
 **5. Generate the Application Key**
 ```bash
